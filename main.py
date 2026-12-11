@@ -7,7 +7,9 @@ will ship better everyday apps by the end of 2027, and why, to entry.txt.
 The sentence is a fixed, hand-written sentence (no generation, no
 network, no randomness): the program's job is only to emit it
 deterministically as UTF-8 text inside the competition's 1-180
-character gate.
+character gate. The sentence is 171 characters, comfortably inside the
+gate, and because it is a literal with no generation or randomness, every
+run writes byte-identical output.
 """
 
 import os
